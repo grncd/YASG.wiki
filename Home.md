@@ -1,4 +1,4 @@
-Welcome to the YASG wiki!
+# Welcome to the YASG wiki!
 
-Tutorials:
+## Tutorials:
 - How to fix "Failed to retrieve access token."
