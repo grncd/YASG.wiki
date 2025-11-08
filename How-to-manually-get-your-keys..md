@@ -8,7 +8,7 @@ This will show you how to do that.
 ## Getting your API key and Client ID manually
 1. Head over to **[Spotify's Developer Dashboard](https://developer.spotify.com/dashboard)** <br/>
 2. Click the "Create App" button. <br/>
-<img width="25%" alt="image" src="https://github.com/user-attachments/assets/9b302af9-40f2-4d84-a61b-ef45d016771e" /> <br/>
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/9b302af9-40f2-4d84-a61b-ef45d016771e" /> <br/>
 3. Fill in the app name, app description with whatever you want to. <br/>
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/79213be5-fed5-449f-b5db-60a4a63736c8" /> <br/>
 4. Fill in the Redirect URIs with https://example.com. <br/>
